@@ -1,0 +1,185 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #eefaf8;
+    color: #0b2a2e;
+    font-family: "Trebuchet MS","Segoe UI",Arial,sans-serif;
+    line-height: 1.5;
+}
+
+h1 {
+    margin: 0 0 6px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #cfe8e4;
+    margin: 20px 0;
+}
+
+a {
+    color: #076458;
+}
+
+/* plain pages (profile, edit, password, login, register) */
+
+body>h1,
+body>form,
+body>table,
+body>center,
+body>fieldset,
+body>p,
+body>hr,
+body>h2,
+body>h3,
+body>br {
+    max-width: 520px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+body>h1 {
+    margin-top: 40px;
+    text-align: center;
+}
+
+body>form,
+body>table,
+body>center {
+    background: #fff;
+    padding: 24px;
+    border: 2px solid #0b2a2e;
+    border-radius: 6px;
+    box-shadow: 6px 6px 0 #0b8577;
+}
+
+body>center {
+    margin-top: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+td,
+th {
+    padding: 10px;
+    border: 1px solid #cfe8e4;
+    text-align: left;
+}
+
+td:first-child {
+    font-weight: bold;
+    background: #f4fcfb;
+    width: 35%;
+}
+
+input[type=text],
+input[type=password],
+input[type=email],
+input[type=number],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 4px 0 8px;
+    border: 2px solid #0b2a2e;
+    border-radius: 4px;
+    font: inherit;
+    background: #fff;
+}
+
+input[type=submit],
+input[type=button],
+button {
+    padding: 10px 20px;
+    background: #0b8577;
+    color: #fff;
+    border: 2px solid #0b2a2e;
+    border-radius: 4px;
+    font: bold 1rem inherit;
+    cursor: pointer;
+}
+
+input[type=submit]:hover,
+input[type=button]:hover,
+button:hover {
+    background: #076458;
+}
+
+p[align=center] {
+    color: #5b7a78;
+    font-size: .9rem;
+}
+
+body>fieldset {
+    background: #fff;
+    padding: 24px;
+    border: 2px solid #0b2a2e;
+    border-radius: 6px;
+    box-shadow: 6px 6px 0 #0b8577;
+}
+
+body>fieldset form {
+    background: none;
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+    max-width: none;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 8px;
+    color: #076458;
+}
+
+/* small hover and focus effects (same colours as the rest of the site) */
+a:hover {
+    color: #0b8577;
+}
+
+tr:hover td {
+    background: #f4fcfb;
+}
+
+input[type=text]:focus,
+input[type=password]:focus,
+input[type=email]:focus,
+input[type=number]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #0b8577;
+}
+
+.danger {
+    background: #b00020;
+}
+
+.danger:hover {
+    background: #7a0016;
+}
+
+/* dashboard list (plain links, same colours) */
+li a {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+li a:hover {
+    color: #0b8577;
+    text-decoration: underline;
+}
+
+li a.out {
+    color: #b00020;
+}
+
+li a.out:hover {
+    color: #7a0016;
+}
